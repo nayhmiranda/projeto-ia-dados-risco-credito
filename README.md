@@ -73,11 +73,13 @@ O modelo campeão (**Random Forest `max_depth=14`**) foi serializado em `models/
 │   └── features.py      # Função reutilizável criar_comprometimento_renda()
 └── requirements.txt
 
+```
+
 
 ## 5. Como executar localmente
 
 # 1. Clonar o repositório
-git clone [https://github.com/](https://github.com/)<SEU_USUARIO>/projeto-sctec-ia-dados.git
+git clone [https://github.com/](https://github.com/)nayhmiranda/projeto-sctec-ia-dados.git
 cd projeto-sctec-ia-dados
 
 # 2. Criar e ativar o ambiente virtual
@@ -91,4 +93,3 @@ pip install -r requirements.txt
 # 4. Subir a API FastAPI
 uvicorn app.main:app --reload
 
-Acesse a documentação interativa (Swagger UI) em: http://127.0.0.1:8000/docs
