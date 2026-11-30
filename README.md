@@ -93,3 +93,6 @@ pip install -r requirements.txt
 # 4. Subir a API FastAPI
 uvicorn app.main:app --reload
 
+
+# Acesse a documentação interativa (Swagger UI) em: http://127.0.0.1:8000/docs
+
