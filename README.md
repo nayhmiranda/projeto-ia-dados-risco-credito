@@ -79,7 +79,7 @@ O modelo campeão (**Random Forest `max_depth=14`**) foi serializado em `models/
 ## 5. Como executar localmente
 
 # 1. Clonar o repositório
-git clone [https://github.com/](https://github.com/nayhmiranda/projeto-sctec-ia-dados.git)
+git clone https://github.com/nayhmiranda/projeto-sctec-ia-dados.git
 cd projeto-sctec-ia-dados
 
 # 2. Criar e ativar o ambiente virtual
